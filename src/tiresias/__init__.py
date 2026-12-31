@@ -6,6 +6,7 @@ Tiresias: a character-level, span-masked, encoder-only model
 - re-exports the config, model, and data-collation classes
 - registers Tiresias with the transformers Auto* factories on import so that a saved model can be reloaded with HF's ``AutoModelForMaskedLM.from_pretrained``
 """
+__version__ = "1.0.0"
 
 from .modeling.configuration_tiresias import TiresiasConfig
 from .modeling.modeling_tiresias import (
@@ -56,8 +57,6 @@ __all__ = [
     "DatasetForMaskedLM",
     "MaskingScheduleType",
 ]
-
-__version__ = "1.0.0"
 
 
 def _register_auto_classes() -> None:

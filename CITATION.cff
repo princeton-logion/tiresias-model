@@ -6,9 +6,9 @@ title: tiresias model
 authors:
 - given-names: Jacob
   family-names: Murel
-  affiliation: Research Computing, Princeton University
+  affiliation: Princeton University
   orcid: https://orcid.org/0000-0002-0959-5448
-version: '1.0'
+version: '1.0.0'
 date-released: 2025-11-23
 repository-code: https://github.com/princeton-logion/tiresias-model
 license: MIT
